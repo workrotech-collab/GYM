@@ -1,0 +1,7 @@
+{
+  "name": "Hardcore Gym Bhiwandi",
+  "description": "High-converting fitness website for Hardcore Gym in Bhiwandi, featuring online booking and WhatsApp integration.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
